@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>visitjordan</title>
+</head>
+<body>
+    <legend>
+    <h1>Famous Touristic Places</h1> 
+    <div class="container"> 
+        <div class="card"> 
+        <img src="./images/petra.webp" alt="Petra" id="place1-img">
+         <h3>Petra, Jordan</h3>
+          <p>Petra is a famous archaeological site in Jordan's southwestern desert. Dating to around 300 B.C., it was the capital of the Nabatean Kingdom. Accessed via a narrow canyon called Al Siq, it contains tombs and temples carved into pink sandstone cliffs, earning its nickname, the "Rose City." Perhaps its most famous structure is 45m-high Al Khazneh, a temple with an ornate, Greek-style facade, and known as The Treasury</p> 
+          <button onclick="changeImage('place1-img',)">submit</button>
+         </div>
+
+         <div class="card">
+             <img src="./images/ajloun.webp" alt="Ajloun" id="place2-img">
+              <h3>Ajloun Castle,Jordan</h3> 
+              <p>Ajloun Castle, medieval name Qalʻat ar-Rabad, is a 12th-century Muslim castle situated in northwestern Jordan. It is placed on a hilltop belonging to the Mount Ajloun district, also known as Jabal Auf after a Bedouin tribe which had captured the area in the 12th century.</p> 
+              <button onclick="changeImage('place2-img',)">submit</button> 
+            
+            </div>
+
+
+            <div class="card">
+                 <img src="./images/Aqaba_Red_Sea.webp" alt="Aqaba" id="place3-img"> 
+                <h3>Aqaba,Red sea</h3>
+                 <p>A Complete Aqaba Itinerary: 1-2 Days in Jordan's Port CityAqaba is Jordan's only coastal city, located on the Red Sea's Gulf of Aqaba, serving as a vital port, economic hub, and popular tourist destination known for its beaches, diving, resorts, and proximity to attractions like Wadi Rum and Petra, blending desert landscapes with vibrant marine life and rich history, making it a key part of Jordan's "Golden Tourist Triangle". </p>
+                  <button onclick="changeImage('place3-img')">submit</button>
+             </div>
+
+             <div class="card">
+                 <img src="./images/jarash.webp" alt="jerash" id="place4-img">
+                  <h3>Jerash, Jordan</h3>
+                   <p>Jerash is a major archaeological site in northern Jordan, famous for its remarkably well-preserved Roman ruins, earning it nicknames like the "Pompeii of the East". Once a thriving Greco-Roman city (Gerasa) in the Decapolis, it features grand colonnaded streets, temples, theatres, plazas, and Hadrian's Arch, showcasing a unique blend of Eastern and Western cultures. Located about 48 km north of Amman, it's one of Jordan's top tourist destinations, offering a stunning glimpse into ancient urban life. </p> 
+                   <button onclick="changeImage('place4-img')">submit</button>
+             </div>
+
+             <div class="card">
+                 <img src="./images/wadi rum.webp" alt="wadi rum" id="place5-img"> 
+                 <h3>Wadi Rum, Jordan</h3>
+                  <p>Wadi Rum, Jordan's "Valley of the Moon," is a stunning protected desert wilderness known for its dramatic sandstone mountains, vast red sands, ancient rock carvings, and Bedouin culture, offering activities like jeep tours, hiking, rock climbing, and incredible stargazing, famously used as a Martian landscape in films like The Martian. It's a UNESCO World Heritage site where visitors experience traditional nomadic life through camps and explore unique geological formations like natural arches and narrow canyons</p>
+                  <button onclick="changeImage('place5-img')">submit</button> 
+            </div>
+
+
+            <div class="card">
+                 <img src="./images/dead sea.webp" alt="Dead sea" id="place6-img">
+                  <h3>Dead Sea, Jordan</h3>
+                   <p>The Dead Sea is a hypersaline lake on the border of Jordan,and the West Bank, famous as the world's lowest point (over 400m below sea level) and for its buoyant, mineral-rich waters that allow effortless floating, making it a popular wellness destination for its therapeutic mud and salt. Its extreme saltiness (about 10x ocean water) prevents most life, hence its name, but its historical significance and unique landscape draw visitors for health treatments, unique photos, and nearby biblical sites like the Baptism Site (Al-Maghtas). </p>
+                    <button onclick="changeImage('place6-img')">submit</button> 
+            </div>
+         </div>
+         </legend>
+
+
+
+
+
+
+         <script>
+          function changeImage(imgId, url)
+           { document.getElementById(imgId).src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI-lT6TcSB0vQ1r4MdN9NUcMtLT2jfKsnyzrnlAkCv-okumI80jMY9n-mNvEsGm4YF2Yk&usqp=CAU";
+          (url, "_blank"); }
+           </script>
+</body>
+</html>
